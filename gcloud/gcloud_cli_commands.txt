@@ -1,0 +1,10 @@
+gcloud projects add-iam-policy-binding project-b6d123bb-c7f4-42ac-8e8 --member="serviceAccount:140147475916-compute@developer.gserviceaccount.com" --role="roles/storage.objectViewer"
+
+gcloud run jobs deploy e-scooter-parking-job --source . --region europe-west1
+
+
+gcloud projects add-iam-policy-binding project-b6d123bb-c7f4-42ac-8e8 --member="serviceAccount:140147475916-compute@developer.gserviceaccount.com" --role="roles/artifactregistry.reader"
+
+gcloud projects add-iam-policy-binding project-b6d123bb-c7f4-42ac-8e8 --member="serviceAccount:140147475916-compute@developer.gserviceaccount.com" --role="roles/artifactregistry.writer"
+
+
